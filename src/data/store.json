@@ -1,0 +1,15 @@
+{
+  "products": [
+    { "id": "P1", "name": "Trail Runner Shoes", "price": 79.99, "stock": 12, "sizes": [7, 8, 9, 10] },
+    { "id": "P2", "name": "Waterproof Jacket", "price": 120.0, "stock": 0, "sizes": ["S", "M", "L"] },
+    { "id": "P3", "name": "Cotton T-Shirt", "price": 19.99, "stock": 50, "sizes": ["S", "M", "L", "XL"] }
+  ],
+  "policies": {
+    "returns": "Items can be returned within 30 days of delivery if unused and in original packaging. Refunds go to the original payment method within 5 business days after we receive the item. Sale items are final sale.",
+    "shipping": "Standard shipping takes 3-5 business days and costs $4.99. It is free on orders over $50. Express shipping takes 1-2 business days and costs $12.99. We do not ship internationally."
+  },
+  "orders": [
+    { "orderId": "A1001", "customerId": "C1", "status": "Shipped", "items": ["Trail Runner Shoes"], "eta": "2026-12-15" },
+    { "orderId": "A1002", "customerId": "C2", "status": "Processing", "items": ["Cotton T-Shirt"], "eta": "2026-12-18" }
+  ]
+}
