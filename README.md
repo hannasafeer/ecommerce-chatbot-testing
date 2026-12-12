@@ -57,6 +57,7 @@ npx playwright test tests/ui tests/api   # fast tests
 npx playwright test tests/ai --workers=1 # AI evaluation (about 4-5 minutes)
 npx playwright show-report
 ```
+Without a Groq key, the UI tests and the API validation tests still run. The tests that call the AI (one API test and the full AI evaluation) need the key.
 
 ## Limitations
 
