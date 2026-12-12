@@ -54,6 +54,11 @@
       errorBox.textContent = "";
       const message = input.value;
 
+      if (message.trim() === "") {
+    errorBox.textContent = "message is required";
+    return;
+    }
+
       addMessage(message, "user");
       input.value = "";
       sendBtn.disabled = true;
